@@ -1,0 +1,4 @@
+Nombre | Edad | Altura | Estado Civil | Teléfono 
+Diego | 31 |  1.80 |  soltero |  555555555
+Daniel | 31 |  1.79 |  soltero |  999999999
+Lady | 23 |  1.60 |  Soltera |  999999999
